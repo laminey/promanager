@@ -9,3 +9,19 @@ git diff --staged
 git commit -m "Enregistrer ProManager V0 console"
 git log --oneline
 git status
+
+git add modeles.py gestionnaire.py app_v1.py verification_v1.py
+git diff --staged
+git commit -m "Structurer ProManager en objets et vérifier les statuts"
+git switch main
+git merge refonte-poo
+git log --oneline --graph --all
+git status
+
+git add promager/ requirements.txt README.md
+git diff --staged
+git commit -m "Structurer ProManager en objets et vérifier les statuts"
+git switch main
+git merge refonte-poo
+git log --oneline --graph --all
+git status
