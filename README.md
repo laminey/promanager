@@ -20,7 +20,7 @@ git status
 
 git add promager/ requirements.txt README.md
 git diff --staged
-git commit -m "Structurer ProManager en objets et vérifier les statuts"
+git commit -m "Structurer ProManager Package et modules:CRUD et transactions"
 git switch main
 git merge refonte-poo
 git log --oneline --graph --all
