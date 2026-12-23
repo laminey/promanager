@@ -18,10 +18,10 @@ git merge refonte-poo
 git log --oneline --graph --all
 git status
 
-git add promager/ requirements.txt README.md
+git add promanager/ requirements.txt README.md
 git diff --staged
 git commit -m "Structurer ProManager Package et modules:CRUD et transactions"
 git switch main
-git merge refonte-poo
+git merge persistance-v2
 git log --oneline --graph --all
 git status
