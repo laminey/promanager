@@ -24,7 +24,18 @@ git add promanager/ requirements.txt README.md
 git diff --staged
 git commit -m "Structurer ProManager Package et modules:CRUD et transactions"
 git switch main
-git merge persistance-v2
+git merge refonte-poo
 git log --oneline --graph --all
 git status
-git push origin main
+
+git status
+git switch -c api-v3
+python --version
+python -m pip install "fastapi>=0.115,<1" "pydantic>=2,<3" uvicorn
+....
+git status
+git add promanager/api.py promanager/index.html README.md
+git diff --cached
+git commit -m "V3 : API des demandes et page de suivi"
+git push origin api-v3
+git status

@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="fr">
+    <meta charset="utf-8">
+    <title>ProManager</title>
+    <h1>Suivi des demandes</h1>
+    <button id="charger">Actualiser</button>
+    <p id="info" role="status"></p>
+    <ul id="liste"></ul>
+    <script>
+        const liste = document.querySelector("#liste");
+        const info = document.querySelector("#info");
+        async function charger() {
+            liste.replaceChildren();
+            info.textContent = "Chargement…";
+  	      try {
+                 const r = await fetch("/demandes");
+                 if (!r.ok) throw new Error("HTTP " + r.status);
+                 const demandes = await r.json();
+                 for (const d of demandes) {
+                    const li = document.createElement("li");
+                    li.textContent = "#" + d.id + " " + d.titre + " • " + d.statut;
+                    liste.append(li);
+                  }
+                 info.textContent = demandes.length + " demande(s)";
+             } catch (e) {
+                 info.textContent = "Lecture impossible. " + e.message;
+             }
+         }
+         document.querySelector("#charger").onclick = charger;
+         charger();
+     </script>
+</html>
