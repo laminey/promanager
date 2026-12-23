@@ -4,8 +4,8 @@ from gestionnaire import Gestionnaire
  
 def main():
     gestion = Gestionnaire()
-    demandeur = Utilisateur(1, "Awa")
-    responsable = Utilisateur(2, "Moussa", "responsable")
+    demandeur = Utilisateur(1, "Massaer")
+    responsable = Utilisateur(2, "Ngouille", "responsable")
     while True:
         print("\n1 Créer | 2 Lister | 3 Rechercher")
         print("4 Affecter | 5 Clôturer | 0 Quitter")

@@ -8,8 +8,8 @@ def refuse(action):
     raise AssertionError("Une ValueError était attendue")
 
 g = Gestionnaire()
-a = Utilisateur(1, "Awa")
-r = Utilisateur(2, "Moussa", "responsable")
+a = Utilisateur(1, "Massaer")
+r = Utilisateur(2, "Ngouille", "responsable")
 d = g.creer("Incident réseau", a, "Haute")
 assert d.id == 1 and d.statut == "Nouvelle"
 refuse(lambda: g.creer(""
