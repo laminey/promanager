@@ -23,5 +23,5 @@ def initialiser(db):
         
         db.executemany("""INSERT INTO utilisateur VALUES (?, ?, ?)
             ON CONFLICT(id) DO NOTHING""", [
-            (1, "Awa", "collaborateur"), (2, "Moussa", "responsable")
+            (1, "Massaer", "collaborateur"), (2, "Ngouille", "responsable")
         ])
